@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='login.css')}}"/>
+    <script src="https://kit.fontawesome.com/0cc1064ad4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    {% for message in messages %}
+      <center>{{ message }} </center>
+    {% endfor %}
+   
+    {% endif %}
+    {% endwith %}
+    <section class="mydata">
+        <h1>Login</h1>
+        <form class="myform" method="post">
+        <label><i class="fa-solid fa-envelope"></i>Useremail</label>
+        <input type="text" name="uemail" placeholder="Enter the useemail" required/>
+        <label><i class="fa-solid fa-lock"></i>Password</label>
+        <input type="password" name="password" placeholder="Eg:john1" required/>
+        <button class="btn">Sign in</button>
+        </form>
+    </section>    
+</body>
+</html>

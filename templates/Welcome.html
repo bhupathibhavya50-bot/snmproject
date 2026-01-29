@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/Welcome.css">
+</head>
+<body>
+    <div id="main">
+
+        <h1 class="heading">WELCOME </h1>   
+          
+         <a href="{{url_for('register')}}"><button class="btn1">Registration</button></a>   
+            <!-- to redirect to register page when clicking on button we use the <a> tag with that syntax--> 
+         <a href="{{url_for('login')}}"><button class="btn2">Login</button></a>   
+
+
+        
+    </div>
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    {% for message in messages %}
+      <center>{{ message }} </center>
+    {% endfor %}
+   
+    {% endif %}
+    {% endwith %}
+</body>
+</html>

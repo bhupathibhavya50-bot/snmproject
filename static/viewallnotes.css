@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(214,246,235);
+}.one{
+    margin-left: 32%;
+    width: 50%;
+    background-color: white;
+}
+.mydata{
+    display:flex;
+    flex-direction: column;
+    width: 400px;
+    margin-left: 30%;
+    padding: 7vh;
+    box-shadow: 2px 3px 15px gray;
+    margin-top: 15%;
+    background-color: white;
+}

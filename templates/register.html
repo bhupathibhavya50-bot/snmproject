@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/register.css"/>    <!-- Here we have to change the css file name -->
+    <script src="https://kit.fontawesome.com/0cc1064ad4.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+        <center>
+             <form method="post">
+            <label>Register</label><br>
+            <input type="text" name="uname" placeholder="Enter your name"/><br><br>
+            <input type="email" name="uemail" placeholder="Enter your email"/><br><br>
+            <input type="password" name="password" placeholder="Enter password"/><br><br>
+            <button>Submit</button>
+        </center>
+    </form>
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    {% for message in messages %}
+      <center>{{ message }} </center>
+    {% endfor %}
+   
+    {% endif %}
+    {% endwith %}
+</body>
+</html>
